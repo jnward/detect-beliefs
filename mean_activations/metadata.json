@@ -1,0 +1,6 @@
+{
+  "n_tokens": 1000072,
+  "n_layers": 48,
+  "d_model": 3840,
+  "model_name": "google/gemma-3-12b-it"
+}
